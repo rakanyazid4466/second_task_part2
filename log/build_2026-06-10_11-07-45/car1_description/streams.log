@@ -1,0 +1,46 @@
+[1.740s] Invoking command in '/root/workspaces/second_task_part2/car1_description': PYTHONPATH=/root/workspaces/second_task_part2/build/car1_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/workspaces/second_task_part2/install/car1_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/car1_description build --build-base /root/workspaces/second_task_part2/build/car1_description/build install --record /root/workspaces/second_task_part2/build/car1_description/install.log --single-version-externally-managed install_data
+[2.139s] running egg_info
+[2.157s] creating ../build/car1_description/car1_description.egg-info
+[2.190s] writing ../build/car1_description/car1_description.egg-info/PKG-INFO
+[2.222s] writing dependency_links to ../build/car1_description/car1_description.egg-info/dependency_links.txt
+[2.241s] writing requirements to ../build/car1_description/car1_description.egg-info/requires.txt
+[2.259s] writing top-level names to ../build/car1_description/car1_description.egg-info/top_level.txt
+[2.284s] writing manifest file '../build/car1_description/car1_description.egg-info/SOURCES.txt'
+[2.396s] reading manifest file '../build/car1_description/car1_description.egg-info/SOURCES.txt'
+[2.416s] writing manifest file '../build/car1_description/car1_description.egg-info/SOURCES.txt'
+[2.438s] running build
+[2.442s] running build_py
+[2.442s] creating /root/workspaces/second_task_part2/build/car1_description/build
+[2.443s] creating /root/workspaces/second_task_part2/build/car1_description/build/lib
+[2.443s] creating /root/workspaces/second_task_part2/build/car1_description/build/lib/car1_description
+[2.463s] copying car1_description/__init__.py -> /root/workspaces/second_task_part2/build/car1_description/build/lib/car1_description
+[2.486s] running install
+[2.506s] running install_lib
+[2.538s] creating /root/workspaces/second_task_part2/install/car1_description/lib/python3.12/site-packages/car1_description
+[2.572s] copying /root/workspaces/second_task_part2/build/car1_description/build/lib/car1_description/__init__.py -> /root/workspaces/second_task_part2/install/car1_description/lib/python3.12/site-packages/car1_description
+[2.591s] byte-compiling /root/workspaces/second_task_part2/install/car1_description/lib/python3.12/site-packages/car1_description/__init__.py to __init__.cpython-312.pyc
+[2.611s] running install_data
+[2.633s] creating /root/workspaces/second_task_part2/install/car1_description/share/ament_index
+[2.642s] creating /root/workspaces/second_task_part2/install/car1_description/share/ament_index/resource_index
+[2.643s] creating /root/workspaces/second_task_part2/install/car1_description/share/ament_index/resource_index/packages
+[2.643s] copying resource/car1_description -> /root/workspaces/second_task_part2/install/car1_description/share/ament_index/resource_index/packages
+[2.643s] copying package.xml -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description
+[2.675s] creating /root/workspaces/second_task_part2/install/car1_description/share/car1_description/launch
+[2.692s] copying launch/gazebo_sim.launch.py -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/launch
+[2.720s] creating /root/workspaces/second_task_part2/install/car1_description/share/car1_description/urdf
+[2.742s] copying urdf/robot.urdf.xacro -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/urdf
+[2.767s] copying urdf/materials.xacro -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/urdf
+[2.793s] copying urdf/gazebo.xacro -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/urdf
+[2.821s] creating /root/workspaces/second_task_part2/install/car1_description/share/car1_description/meshes
+[2.837s] copying meshes/left_front_wheel_1.stl -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/meshes
+[2.915s] copying meshes/right_back_wheel_2.stl -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/meshes
+[3.001s] copying meshes/right_front_wheel__1.stl -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/meshes
+[3.071s] copying meshes/right_back_wheel__1__1.stl -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/meshes
+[3.139s] copying meshes/base_link.stl -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/meshes
+[3.184s] creating /root/workspaces/second_task_part2/install/car1_description/share/car1_description/config
+[3.193s] copying config/ros_gz_bridge.yaml -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/config
+[3.216s] running install_egg_info
+[3.257s] Copying ../build/car1_description/car1_description.egg-info to /root/workspaces/second_task_part2/install/car1_description/lib/python3.12/site-packages/car1_description-0.0.1-py3.12.egg-info
+[3.446s] running install_scripts
+[3.714s] writing list of installed files to '/root/workspaces/second_task_part2/build/car1_description/install.log'
+[3.768s] Invoked command in '/root/workspaces/second_task_part2/car1_description' returned '0': PYTHONPATH=/root/workspaces/second_task_part2/build/car1_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/workspaces/second_task_part2/install/car1_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/car1_description build --build-base /root/workspaces/second_task_part2/build/car1_description/build install --record /root/workspaces/second_task_part2/build/car1_description/install.log --single-version-externally-managed install_data

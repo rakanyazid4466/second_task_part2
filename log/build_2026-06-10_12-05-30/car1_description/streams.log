@@ -1,0 +1,20 @@
+[3.437s] Invoking command in '/root/workspaces/second_task_part2/car1_description': PYTHONPATH=/root/workspaces/second_task_part2/build/car1_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/workspaces/second_task_part2/install/car1_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/car1_description build --build-base /root/workspaces/second_task_part2/build/car1_description/build install --record /root/workspaces/second_task_part2/build/car1_description/install.log --single-version-externally-managed install_data
+[4.353s] running egg_info
+[4.421s] writing ../build/car1_description/car1_description.egg-info/PKG-INFO
+[4.460s] writing dependency_links to ../build/car1_description/car1_description.egg-info/dependency_links.txt
+[4.494s] writing requirements to ../build/car1_description/car1_description.egg-info/requires.txt
+[4.514s] writing top-level names to ../build/car1_description/car1_description.egg-info/top_level.txt
+[4.695s] reading manifest file '../build/car1_description/car1_description.egg-info/SOURCES.txt'
+[4.716s] writing manifest file '../build/car1_description/car1_description.egg-info/SOURCES.txt'
+[4.743s] running build
+[4.762s] running build_py
+[4.786s] running install
+[4.812s] running install_lib
+[4.836s] running install_data
+[4.858s] copying urdf/robot.urdf.xacro -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/urdf
+[4.904s] running install_egg_info
+[4.963s] removing '/root/workspaces/second_task_part2/install/car1_description/lib/python3.12/site-packages/car1_description-0.0.1-py3.12.egg-info' (and everything under it)
+[5.027s] Copying ../build/car1_description/car1_description.egg-info to /root/workspaces/second_task_part2/install/car1_description/lib/python3.12/site-packages/car1_description-0.0.1-py3.12.egg-info
+[5.260s] running install_scripts
+[5.601s] writing list of installed files to '/root/workspaces/second_task_part2/build/car1_description/install.log'
+[5.715s] Invoked command in '/root/workspaces/second_task_part2/car1_description' returned '0': PYTHONPATH=/root/workspaces/second_task_part2/build/car1_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/workspaces/second_task_part2/install/car1_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/car1_description build --build-base /root/workspaces/second_task_part2/build/car1_description/build install --record /root/workspaces/second_task_part2/build/car1_description/install.log --single-version-externally-managed install_data

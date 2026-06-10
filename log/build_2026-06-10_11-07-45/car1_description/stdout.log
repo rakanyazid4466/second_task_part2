@@ -1,0 +1,44 @@
+running egg_info
+creating ../build/car1_description/car1_description.egg-info
+writing ../build/car1_description/car1_description.egg-info/PKG-INFO
+writing dependency_links to ../build/car1_description/car1_description.egg-info/dependency_links.txt
+writing requirements to ../build/car1_description/car1_description.egg-info/requires.txt
+writing top-level names to ../build/car1_description/car1_description.egg-info/top_level.txt
+writing manifest file '../build/car1_description/car1_description.egg-info/SOURCES.txt'
+reading manifest file '../build/car1_description/car1_description.egg-info/SOURCES.txt'
+writing manifest file '../build/car1_description/car1_description.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /root/workspaces/second_task_part2/build/car1_description/build
+creating /root/workspaces/second_task_part2/build/car1_description/build/lib
+creating /root/workspaces/second_task_part2/build/car1_description/build/lib/car1_description
+copying car1_description/__init__.py -> /root/workspaces/second_task_part2/build/car1_description/build/lib/car1_description
+running install
+running install_lib
+creating /root/workspaces/second_task_part2/install/car1_description/lib/python3.12/site-packages/car1_description
+copying /root/workspaces/second_task_part2/build/car1_description/build/lib/car1_description/__init__.py -> /root/workspaces/second_task_part2/install/car1_description/lib/python3.12/site-packages/car1_description
+byte-compiling /root/workspaces/second_task_part2/install/car1_description/lib/python3.12/site-packages/car1_description/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /root/workspaces/second_task_part2/install/car1_description/share/ament_index
+creating /root/workspaces/second_task_part2/install/car1_description/share/ament_index/resource_index
+creating /root/workspaces/second_task_part2/install/car1_description/share/ament_index/resource_index/packages
+copying resource/car1_description -> /root/workspaces/second_task_part2/install/car1_description/share/ament_index/resource_index/packages
+copying package.xml -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description
+creating /root/workspaces/second_task_part2/install/car1_description/share/car1_description/launch
+copying launch/gazebo_sim.launch.py -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/launch
+creating /root/workspaces/second_task_part2/install/car1_description/share/car1_description/urdf
+copying urdf/robot.urdf.xacro -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/urdf
+copying urdf/materials.xacro -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/urdf
+copying urdf/gazebo.xacro -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/urdf
+creating /root/workspaces/second_task_part2/install/car1_description/share/car1_description/meshes
+copying meshes/left_front_wheel_1.stl -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/meshes
+copying meshes/right_back_wheel_2.stl -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/meshes
+copying meshes/right_front_wheel__1.stl -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/meshes
+copying meshes/right_back_wheel__1__1.stl -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/meshes
+copying meshes/base_link.stl -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/meshes
+creating /root/workspaces/second_task_part2/install/car1_description/share/car1_description/config
+copying config/ros_gz_bridge.yaml -> /root/workspaces/second_task_part2/install/car1_description/share/car1_description/config
+running install_egg_info
+Copying ../build/car1_description/car1_description.egg-info to /root/workspaces/second_task_part2/install/car1_description/lib/python3.12/site-packages/car1_description-0.0.1-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/root/workspaces/second_task_part2/build/car1_description/install.log'
