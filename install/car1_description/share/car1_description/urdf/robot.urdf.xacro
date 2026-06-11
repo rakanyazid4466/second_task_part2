@@ -6,8 +6,8 @@
   <link name="base_link">
     <inertial>
       <origin xyz="-0.02104445154612837 0.0019484053845084876 4.608228219651872e-05" rpy="0 0 0"/>
-      <mass value="0.014333516166640917"/>
-      <inertia ixx="1e-06" iyy="3e-06" izz="3e-06" ixy="-0.0" iyz="-0.0" ixz="0.0"/>
+      <mass value="1.5"/>
+      <inertia ixx="0.03" iyy="0.03" izz="0.04" ixy="0.0" iyz="0.0" ixz="0.0"/>
     </inertial>
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
@@ -27,8 +27,8 @@
   <link name="right_back_wheel_2">
     <inertial>
       <origin xyz="-2.5499716870873435e-05 -0.007068659694869734 -1.9858653695992504e-07" rpy="0 0 0"/>
-      <mass value="0.008351066496831873"/>
-      <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="0.0" ixz="0.0"/>
+      <mass value="0.08"/>
+      <inertia ixx="0.00002" iyy="0.00002" izz="0.00002" ixy="0.0" iyz="0.0" ixz="0.0"/>
     </inertial>
     <visual>
       <origin xyz="0.39616 0.05523 -0.01448" rpy="0 0 0"/>
@@ -48,8 +48,8 @@
   <link name="right_back_wheel__1__1">
     <inertial>
       <origin xyz="2.6400567915522977e-05 0.007075647359271771 -2.0134369776818317e-07" rpy="0 0 0"/>
-      <mass value="0.008351186641661986"/>
-      <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="0.0" ixz="0.0"/>
+      <mass value="0.08"/>
+      <inertia ixx="0.00002" iyy="0.00002" izz="0.00002" ixy="0.0" iyz="0.0" ixz="0.0"/>
     </inertial>
     <visual>
       <origin xyz="0.3956 -0.09743 -0.01448" rpy="0 0 0"/>
@@ -61,7 +61,7 @@
     <collision>
       <origin xyz="0.3956 -0.09743 -0.01448" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="package://car1_description/meshes/right_back_wheel__1__1.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://car1_description/meshes/right_back_wheel__1__1.stl" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
@@ -69,8 +69,8 @@
   <link name="left_front_wheel_1">
     <inertial>
       <origin xyz="-2.2708348727470268e-05 -0.00611016438615216 -2.0071294636590277e-07" rpy="0 0 0"/>
-      <mass value="0.0052847307591552106"/>
-      <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="0.0" ixz="0.0"/>
+      <mass value="0.08"/>
+      <inertia ixx="0.00002" iyy="0.00002" izz="0.00002" ixy="0.0" iyz="0.0" ixz="0.0"/>
     </inertial>
     <visual>
       <origin xyz="0.03611 0.05655 -0.01829" rpy="0 0 0"/>
@@ -90,8 +90,8 @@
   <link name="right_front_wheel__1">
     <inertial>
       <origin xyz="2.215407978409115e-05 0.006115984947110504 -2.017744543385703e-07" rpy="0 0 0"/>
-      <mass value="0.005284756151948125"/>
-      <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="0.0" ixz="0.0"/>
+      <mass value="0.08"/>
+      <inertia ixx="0.00002" iyy="0.00002" izz="0.00002" ixy="0.0" iyz="0.0" ixz="0.0"/>
     </inertial>
     <visual>
       <origin xyz="0.03555 -0.09611 -0.01829" rpy="0 0 0"/>
